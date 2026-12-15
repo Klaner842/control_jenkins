@@ -29,7 +29,7 @@ test {
 jacocoTestReport {
     dependsOn test
     reports {
-        xml.requires = true
+        xml.required = true
     }
 }
 
